@@ -1,0 +1,17 @@
+{
+  "name": "MamaCare – Personal Health Tracker",
+  "short_name": "MamaCare",
+  "description": "Catatan pribadi gula darah, asam urat, kolesterol, dan tekanan darah. Data tersimpan di HP, tanpa login.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff6ee",
+  "theme_color": "#fff6ee",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
